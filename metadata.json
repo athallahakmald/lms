@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Enterprise Learning & Workforce Portal",
+  "description": "AI-powered corporate learning management, workforce competency analytics, and internal support portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
